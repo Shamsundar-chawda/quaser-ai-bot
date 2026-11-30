@@ -1,6 +1,6 @@
 # ⚡ QUASER AI — Universal Intelligence & Document Platform
 
-**QUASER** is a high-performance conversational AI and Document Intelligence assistant modeled after the design systems of **ChatGPT, Claude, and Cursor**. It answers every question across general and technical domains, deeply comprehends PDFs, Word documents (`.docx`), source code, datasets, and text files, and seamlessly embeds into any personal web or mobile application.
+**QUASER** is a high-performance conversational AI and Document Intelligence assistant model. It answers every question across general and technical domains, deeply comprehends PDFs, Word documents (`.docx`), source code, datasets, and text files, and seamlessly embeds into any personal web or mobile application.
 
 ---
 
@@ -52,41 +52,8 @@ python -m uvicorn backend.app:app --host 127.0.0.1 --port 8000 --reload
 
 ---
 
-## 🔌 Integrating QUASER into Your Personal Projects
 
-### HTML / Any Website
-```html
-<script src="http://localhost:8000/quaser-widget.js" data-api="http://localhost:8000"></script>
-```
 
-### React / Next.js
-```jsx
-import { useEffect } from 'react';
-
-export default function QuaserWidget() {
-  useEffect(() => {
-    const s = document.createElement("script");
-    s.src = "http://localhost:8000/quaser-widget.js";
-    s.setAttribute("data-api", "http://localhost:8000");
-    document.body.appendChild(s);
-  }, []);
-
-  return null;
-}
-```
-
-### Python REST API Client
-```python
-import requests
-
-res = requests.post("http://localhost:8000/api/chat", json={
-    "message": "Summarize the key findings from my uploaded documents",
-    "stream": False
-})
-print("QUASER:", res.json()["reply"])
-```
-
----
 
 ## 📁 Project Architecture
 
