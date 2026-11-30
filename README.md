@@ -15,7 +15,7 @@
 - **🎯 Hybrid RAG (Retrieval-Augmented Generation)**:
   - BM25 exact lexical term matching + semantic character n-gram cosine similarity.
   - **Perplexity/Claude-Style Source Citations**: Every answer grounded in documents cites exact file names and page numbers with match percentages. Clicking a citation opens a full context preview.
-- **✨ Professional UI (ChatGPT / Claude / Cursor Design System)**:
+- **✨ Professional UI
   - Collapsible left navigation sidebar with multi-session chat history (`Ctrl+K` for new chat).
   - Centered reading column (`max-width: 820px`) with high-legibility typography (Inter & JetBrains Mono).
   - Floating bottom input capsule with attached-files preview tray.
@@ -26,12 +26,9 @@
   - Drop `<script src="http://localhost:8000/quaser-widget.js"></script>` into **any** personal project to add a floating, animated chat assistant with document support!
   - Pre-built code snippets for React, Next.js, Vue, cURL REST API, and Python.
 - **⚙️ Multi-Model Engine**:
-  - Built-in support for **Google Gemini 3.8 Flash** (`gemini-3.8-flash`, `gemini-flash-lite-latest`, `gemini-3-flash-preview`).
-  - Built-in support for **OpenAI** (`gpt-4o`, `gpt-4o-mini`).
-  - Custom / Local LLMs (Ollama, LMStudio, vLLM).
   - Built-in Smart RAG fallback (works out of the box even without an external API key!).
 
----
+
 
 ## 🚀 Quickstart Guide
 
@@ -119,28 +116,13 @@ chawda-ai-bot/
 
 ## 🚀 Quick Start
 
-1. **Clone the repository**:
-   ```bash
-   git clone https://github.com/Shamsundar-chawda/quaser-ai-bot.git
-   cd quaser-ai-bot
-   ```
 
-2. **Configure your API Key**:
-   - Copy `config.example.json` to `config.json` and insert your [Google AI Studio Gemini API Key](https://aistudio.google.com/):
-     ```bash
-     copy config.example.json config.json
-     ```
-   - *Or* set the environment variable:
-     ```bash
-     set GEMINI_API_KEY=your_key_here
-     ```
 
-3. **Install dependencies & Launch**:
+ **Install dependencies & Launch**:
    ```bash
    pip install -r requirements.txt
    python run.py
    ```
-   *On Windows, you can simply double-click `start.bat`.*
 
 4. **Access the Web Console**:
    Open your browser to `http://localhost:8000`.
