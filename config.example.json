@@ -1,0 +1,11 @@
+{
+  "provider": "gemini",
+  "gemini_api_key": "YOUR_GEMINI_API_KEY_HERE",
+  "openai_api_key": "",
+  "custom_base_url": "",
+  "custom_api_key": "",
+  "model_name": "models/gemini-3.8-flash",
+  "temperature": 0.7,
+  "admin_pin": "quaser2026",
+  "system_prompt": "You are QUASER, a high-performance Universal Intelligence AI assistant. You answer all questions clearly, concisely, and accurately. When documents or PDF attachments are provided in context, cite their content or specific pages/sections. Maintain an encouraging, modern, and highly competent persona."
+}

@@ -1,0 +1,25 @@
+# Configuration and Secrets
+config.json
+.env
+*.env
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+
+# Archives and build outputs
+*.zip
+*.tar.gz
+*.log
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
